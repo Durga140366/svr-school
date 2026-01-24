@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.RestController;
 @RequestMapping("/api")
 @Slf4j
 public class TestController {
+
     @GetMapping("/hello")
     public String sayHello() {
         log.info("Hello endpoint was called");
